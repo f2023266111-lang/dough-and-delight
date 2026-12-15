@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Dough & Delight bakery administrator login.">
+  <title>Admin Login | Dough & Delight</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="admin-page">
+  <header class="site-header">
+    <nav class="navbar container">
+      <a class="brand" href="index.html">Dough <span>&</span> Delight<span class="brand-dot">.</span></a>
+      <a class="text-link" href="index.html">← Back to website</a>
+    </nav>
+  </header>
+
+  <main class="admin-login-main">
+    <section class="admin-login-card" aria-labelledby="loginTitle">
+      <div class="admin-mark" aria-hidden="true">♙</div>
+      <p class="eyebrow">BAKERY MANAGEMENT</p>
+      <h1 id="loginTitle">Welcome back!</h1>
+      <p class="muted">Sign in to access the Dough & Delight admin area.</p>
+
+      <form class="admin-form" id="adminLoginForm">
+        <label for="adminEmail">Email address
+          <input id="adminEmail" name="email" type="email" autocomplete="username" placeholder="admin@doughanddelight.com" required>
+        </label>
+        <label for="adminPassword">Password
+          <div class="password-wrap">
+            <input id="adminPassword" name="password" type="password" autocomplete="current-password" placeholder="Enter your password" required>
+            <button class="show-password" type="button" id="togglePassword" aria-label="Show password">Show</button>
+          </div>
+        </label>
+        <button class="button" type="submit">Log in to admin area <span>→</span></button>
+      </form>
+      <div class="admin-message" id="adminMessage" role="status" aria-live="polite"></div>
+      <div class="admin-demo-note">
+        <strong>Demo login credentials</strong><br>
+        Email: admin@doughanddelight.com<br>
+        Password: Bakery@123
+      </div>
+      <a class="admin-back" href="index.html">← Return to customer website</a>
+    </section>
+  </main>
+
+  <footer class="admin-footer">© <span id="adminYear"></span> Dough & Delight · Admin portal preview</footer>
+  <script src="js/admin.js"></script>
+</body>
+</html>
